@@ -1,0 +1,25 @@
+{
+  "max_retention_days": 30,
+  "assets": [
+    {
+      "id": "LAB-A",
+      "owner": "team-lab",
+      "zone": "isolated-lab",
+      "external_route": false,
+      "admin_auth": "mfa",
+      "logging": true,
+      "snapshot": true,
+      "retention_days": 14
+    },
+    {
+      "id": "LAB-B",
+      "owner": "team-lab",
+      "zone": "shared-lab",
+      "external_route": true,
+      "admin_auth": "password_only",
+      "logging": false,
+      "snapshot": false,
+      "retention_days": 90
+    }
+  ]
+}
