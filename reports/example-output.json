@@ -1,0 +1,43 @@
+{
+  "assets_reviewed": 2,
+  "findings": [
+    {
+      "asset": "LAB-B",
+      "control": "admin_auth_gap",
+      "owner": "team-lab",
+      "remediation": "Use unique strong administrative authentication.",
+      "severity": "high"
+    },
+    {
+      "asset": "LAB-B",
+      "control": "isolation_gap",
+      "owner": "team-lab",
+      "remediation": "Document and verify isolation before authorized use.",
+      "severity": "high"
+    },
+    {
+      "asset": "LAB-B",
+      "control": "logging_gap",
+      "owner": "team-lab",
+      "remediation": "Enable and validate local audit telemetry.",
+      "severity": "medium"
+    },
+    {
+      "asset": "LAB-B",
+      "control": "rollback_gap",
+      "owner": "team-lab",
+      "remediation": "Verify a recoverable baseline before testing.",
+      "severity": "medium"
+    },
+    {
+      "asset": "LAB-B",
+      "control": "retention_gap",
+      "owner": "team-lab",
+      "remediation": "Align synthetic evidence retention with lab policy.",
+      "severity": "low"
+    }
+  ],
+  "high_risk_findings": 2,
+  "mode": "synthetic-offline",
+  "review_state": "remediation_required"
+}
